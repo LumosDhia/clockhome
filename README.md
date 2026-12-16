@@ -16,16 +16,6 @@ A tiny Android launcher that replaces your home screen with a big clock, the dat
 
 <br><br>
 
-| | | |
-|:---:|:---:|:---:|
-| [<img src="docs/media/screenshot-thumb.png" width="160">](docs/media/screenshot.png)<br>📱 **Screenshot**<br>Real capture, Galaxy A14 | [<img src="docs/media/wallpaper-thumb.png" width="160">](docs/media/wallpaper.mp4)<br>🌙 **Wallpaper video**<br>Moon over the dunes, 22 s loop | [<img src="docs/media/screenshot-thumb.png" width="160">](.claude/skills/clockhome/SKILL.md)<br>🧰 **Install guide**<br>Claude skill, any phone |
-
-<br>
-
-🕐 Big clock · 📅 Date · 🎞️ Video wallpaper · 🏠 Home launcher · 🔒 Portrait · ⚡ Android 11+
-
-<sub>[`src`](src) · [`res`](res) · [`build.sh`](build.sh) · [`docs/media`](docs/media)</sub>
-
-<sub>Wallpaper from moewalls.com. Built with a little help from Claude.</sub>
+<sub>Wallpaper from moewalls.com.</sub>
 
 </div>
